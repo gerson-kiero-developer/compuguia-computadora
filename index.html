@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Guía sencilla para conocer el hardware, el software, los procesadores y los componentes de una computadora.">
+  <title>CompuGuía — conoce tu computadora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="CompuGuía, inicio"><span class="brand-mark">C</span><span>compu<span class="brand-light">guía</span></span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <a href="#hardware">Hardware</a><a href="#procesador">Procesador</a><a href="#componentes">Componentes</a><a href="#costos">Costos</a><a href="#software">Software</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> UNA GUÍA PARA EMPEZAR</p>
+        <h1>¿Qué hay<br>dentro de tu<br><span>computadora?</span></h1>
+        <p class="hero-intro">Conoce las piezas físicas y los programas que trabajan juntos cada vez que enciendes tu computador.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#hardware">Empieza a explorar <span>↓</span></a><p>Hardware, software<br>y mucho más.</p></div>
+      </div>
+      <div class="hero-art computer-art" role="img" aria-label="Ilustración de una computadora con sus componentes">
+        <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="computer-screen"><div class="screen-dot"></div><div class="screen-lines"></div><span>HOLA, MUNDO</span></div><div class="computer-base"></div><div class="chip chip-one">CPU</div><div class="chip chip-two">RAM</div>
+        <div class="art-caption"><span>01 / TU COMPUTADORA</span><span>Una gran idea en equipo</span></div>
+      </div>
+      <div class="hero-foot"><span>HARDWARE&nbsp; · &nbsp;SOFTWARE&nbsp; · &nbsp;PROCESADORES</span><span>Desliza para aprender <b>↓</b></span></div>
+    </section>
+
+    <section class="intro section-wrap" id="hardware">
+      <div class="section-label"><span>01</span> DOS PARTES PRINCIPALES</div>
+      <div class="intro-main"><h2>Lo que puedes tocar<br>y lo que puedes <span>usar.</span></h2><p>Una computadora funciona gracias a la colaboración entre sus componentes físicos y las instrucciones que ejecuta. A esas dos partes las llamamos hardware y software.</p></div>
+      <div class="two-parts">
+        <article class="part-card hardware-card"><span class="part-symbol">▦</span><p class="service-index">PARTE FÍSICA</p><h3>Hardware</h3><p>Son las piezas y dispositivos que forman el computador. Puedes verlos y tocarlos: la pantalla, el teclado, la memoria y el procesador, entre otros.</p><span class="part-example">EJEMPLOS: teclado · monitor · RAM</span></article>
+        <article class="part-card software-card"><span class="part-symbol">{ }</span><p class="service-index">PARTE DIGITAL</p><h3>Software</h3><p>Son los sistemas y programas que le indican al hardware qué hacer. Gracias a ellos puedes escribir, navegar por internet, dibujar o jugar.</p><span class="part-example">EJEMPLOS: Windows · navegador · juegos</span></article>
+      </div>
+    </section>
+
+    <section class="cpu-section" id="procesador"><div class="section-wrap cpu-wrap">
+      <div class="section-label"><span>02</span> EL CEREBRO DEL EQUIPO</div>
+      <div class="cpu-main"><div><p class="eyebrow"><span class="eyebrow-dot"></span> PROCESADOR / CPU</p><h2>El que organiza<br>cada <span>operación.</span></h2><p>El procesador (CPU) interpreta instrucciones y realiza cálculos. Coordina muchas de las tareas que ejecuta la computadora, desde abrir una aplicación hasta procesar una hoja de cálculo.</p><p>La CPU está instalada en la placa madre. En su interior tiene varios núcleos que pueden trabajar en distintas tareas. Más núcleos pueden ayudar con trabajos paralelos, aunque el rendimiento también depende de la generación, la velocidad y el programa usado.</p></div>
+        <div class="cpu-visual"><div class="cpu-glow"></div><div class="cpu-chip"><span>CPU</span><strong>CORE<br>PROCESSOR</strong><small>COMPUTE · CONTROL · EXECUTE</small><b>✳</b></div><div class="cpu-caption">UNIDAD CENTRAL DE PROCESAMIENTO</div></div></div>
+      <div class="cpu-facts"><article><b>01</b><h3>Núcleos</h3><p>Unidades de procesamiento dentro del chip. Varios núcleos permiten atender tareas simultáneas.</p></article><article><b>02</b><h3>Frecuencia</h3><p>Se mide comúnmente en GHz y expresa ciclos por segundo. No basta por sí sola para comparar procesadores.</p></article><article><b>03</b><h3>Memoria caché</h3><p>Memoria pequeña y rápida que guarda datos que la CPU podría necesitar pronto.</p></article></div>
+    </div></section>
+
+    <section class="services section-wrap components" id="componentes">
+      <div class="section-label"><span>03</span> LAS PIEZAS DEL HARDWARE</div>
+      <div class="components-heading"><h2>Conoce a los<br><span>integrantes.</span></h2><p>Cada componente tiene una tarea. Juntos convierten instrucciones en todo lo que ves y haces en tu computador.</p></div>
+      <div class="service-grid component-grid">
+        <article class="service-card"><span class="service-icon">▤</span><p class="service-index">01 / PLACA MADRE</p><h3>La base de conexión.</h3><p>Conecta el procesador, la memoria, el almacenamiento y otros dispositivos para que se comuniquen.</p></article>
+        <article class="service-card"><span class="service-icon">▥</span><p class="service-index">02 / MEMORIA RAM</p><h3>El espacio de trabajo.</h3><p>Guarda temporalmente los datos que los programas están usando. Se borra al apagar el equipo.</p></article>
+        <article class="service-card"><span class="service-icon">▰</span><p class="service-index">03 / ALMACENAMIENTO</p><h3>Tus archivos, a salvo.</h3><p>Un SSD o un disco duro conserva el sistema, las aplicaciones y tus documentos incluso apagado.</p></article>
+        <article class="service-card"><span class="service-icon">▧</span><p class="service-index">04 / TARJETA GRÁFICA</p><h3>Imágenes en pantalla.</h3><p>La GPU procesa gráficos y video. Puede estar integrada en el procesador o ser una tarjeta aparte.</p></article>
+        <article class="service-card"><span class="service-icon">⏻</span><p class="service-index">05 / FUENTE DE PODER</p><h3>Energía para funcionar.</h3><p>Convierte la electricidad y la distribuye a los componentes con los voltajes que necesitan.</p></article>
+        <article class="service-card"><span class="service-icon">❄</span><p class="service-index">06 / REFRIGERACIÓN</p><h3>Temperatura bajo control.</h3><p>Disipadores y ventiladores ayudan a sacar el calor que generan el procesador y otros componentes.</p></article>
+      </div>
+      <div class="peripherals"><div><span class="service-icon">⌨</span><h3>Periféricos</h3></div><p>También puedes conectar dispositivos externos: el teclado y el ratón sirven para introducir información; el monitor y los parlantes muestran o reproducen resultados.</p></div>
+    </section>
+
+    <section class="costs section-wrap" id="costos">
+      <div class="section-label"><span>04</span> PRECIOS DE REFERENCIA</div>
+      <div class="costs-heading"><h2>¿Cuánto cuesta<br>armar el <span>equipo?</span></h2><p>Estos valores son ejemplos de componentes nuevos publicados por tiendas colombianas. El precio cambia según la marca, el modelo, la disponibilidad y la fecha.</p></div>
+      <div class="price-table-wrap"><table class="price-table"><thead><tr><th>Componente</th><th>Ejemplo de referencia</th><th>Precio aproximado</th></tr></thead><tbody>
+        <tr><td><strong>Procesador</strong><small>Ejecuta instrucciones y cálculos</small></td><td>AMD Ryzen 5 5600</td><td>$590.000 COP</td></tr>
+        <tr><td><strong>Placa madre</strong><small>Conecta todas las piezas</small></td><td>ASRock B550M-HDV</td><td>$430.000 COP</td></tr>
+        <tr><td><strong>Memoria RAM</strong><small>Espacio temporal de trabajo</small></td><td>16 GB DDR4 3200</td><td>$370.000–$450.000 COP</td></tr>
+        <tr><td><strong>Almacenamiento SSD</strong><small>Guarda sistema y archivos</small></td><td>Kingston NV3 M.2 1 TB</td><td>$632.000 COP</td></tr>
+        <tr><td><strong>Tarjeta gráfica</strong><small>Procesa gráficos e imágenes</small></td><td>Gigabyte RTX 5050 8 GB</td><td>$1.470.000 COP</td></tr>
+        <tr><td><strong>Fuente de poder</strong><small>Distribuye energía</small></td><td>700 W 80+ Bronze</td><td>$243.000–$296.000 COP</td></tr>
+        <tr><td><strong>Refrigeración</strong><small>Ayuda a controlar el calor</small></td><td>Disipador básico para CPU</td><td>$48.000–$159.000 COP</td></tr>
+        <tr><td><strong>Monitor</strong><small>Muestra la imagen del computador</small></td><td>24 pulgadas Full HD</td><td>$421.000–$496.000 COP</td></tr>
+      </tbody></table></div>
+      <p class="costs-note">Los precios son solo una referencia, no una cotización. No incluyen gabinete, teclado, ratón, envío ni armado. Revisa que el procesador, la placa madre y la memoria sean compatibles antes de comprar.</p>
+      <div class="price-sources"><span>FUENTES CONSULTADAS</span><a href="https://olfatotech.com/p/amd-ryzen-5-5600" target="_blank" rel="noopener noreferrer">Comparador de precios: Ryzen 5 5600 ↗</a><a href="https://themark.com.co/wp-content/uploads/2026/11/LISTA-PARTES-NOVIEMBRE-03-1-6.pdf" target="_blank" rel="noopener noreferrer">Lista de componentes, noviembre 2026 ↗</a><a href="https://www.mrpc.com.co/wp-content/uploads/2026/11/LISTA-DE-PRECIOS-MR-PC-PAGINA-06-11-2026.pdf" target="_blank" rel="noopener noreferrer">Lista MR PC, noviembre 2026 ↗</a></div>
+    </section>
+
+    <section class="software-section" id="software"><div class="section-wrap software-wrap">
+      <div class="section-label"><span>05</span> LOS PROGRAMAS</div><div class="software-main"><div><p class="eyebrow"><span class="eyebrow-dot"></span> SOFTWARE</p><h2>Instrucciones que<br>dan vida al <span>hardware.</span></h2><p>Sin software, las piezas físicas no sabrían qué hacer. El software organiza el funcionamiento del equipo y te permite realizar tareas.</p></div><div class="software-types"><article><span>01</span><div><h3>Sistema operativo</h3><p>Administra el computador y permite usar sus recursos. Ejemplos: Windows, macOS y GNU/Linux.</p></div></article><article><span>02</span><div><h3>Aplicaciones</h3><p>Programas para tareas concretas: navegar, escribir, editar fotos, comunicarse o jugar.</p></div></article><article><span>03</span><div><h3>Controladores y utilidades</h3><p>Los controladores ayudan al sistema a comunicarse con dispositivos. Las utilidades mantienen o protegen el equipo.</p></div></article></div></div>
+    </div></section>
+
+    <section class="quiz section-wrap" id="repaso"><div class="section-label"><span>06</span> REPASO RÁPIDO</div><div class="quiz-box"><div><p class="eyebrow"><span class="eyebrow-dot"></span> PON A PRUEBA LO APRENDIDO</p><h2>¿Qué componente<br>es la memoria de<br><span>trabajo?</span></h2></div><div class="quiz-options"><button data-answer="wrong">El SSD</button><button data-answer="correct">La memoria RAM</button><button data-answer="wrong">La fuente de poder</button><p id="quiz-message" aria-live="polite">Elige una respuesta para comprobarlo.</p></div></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#inicio"><span class="brand-mark">C</span><span>compu<span class="brand-light">guía</span></span></a><p>Aprender tecnología, paso a paso.</p><span>© <span id="year"></span> COMPUGUÍA</span><a class="back-top" href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
